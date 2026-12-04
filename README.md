@@ -10,12 +10,13 @@ Repositório com os trabalhos da disciplina de Gestão de Banco de Dados.
 
 ```
 ra007564-lib/
-└── bimestre02-2026/
-    ├── diagrama_der.pdf
-    ├── funcoes.sql
-    ├── script1.sql
-    ├── script2.sql
-    └── README.md
+├── bimestre02-2026/
+│   ├── diagrama_der.pdf
+│   ├── funcoes.sql
+│   ├── script1.sql
+│   ├── script2.sql
+│   └── trigger_pedidos.sql
+└── README.md
 ```
 
 ## Trabalho 01 - Fábrica de Doces
