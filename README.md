@@ -19,19 +19,24 @@ ra007564-lib/
 └── README.md
 ```
 
-## Trabalho 01 - Fábrica de Doces
+## Fábrica de Doces
 
-Banco de dados de uma fábrica de doces que produz doces como brigadeiro,
-pé de moleque, cocada,geleia de mocoto, goiabada,rapadura ,vende doces em pedaços ( etc).
-Controla fornecedores, ingredientes, receitas dos produtos, clientes e pedidos.
+Banco de dados de uma fábrica de doces que produz brigadeiro, pé de moleque, cocada, geleia de mocotó, goiabada, rapadura, entre outros. Controla fornecedores, ingredientes, receitas dos produtos, clientes e pedidos.
 
 Tabelas: fornecedores, ingredientes, produtos, receitas, clientes, pedidos e itens_pedido.
 
-- `script_trabalho01.sql`: criação das tabelas, restrições, inserts e consultas
+- `script1.sql`: criação das tabelas, restrições, inserções e consultas
+- `script2.sql`: mais consultas, com filtros e funções do PostgreSQL
+- `funcoes.sql`: funções em PL/pgSQL
+- `trigger_pedidos.sql`: trigger que grava log dos pedidos
 - `diagrama_der.pdf`: diagrama de entidade e relacionamento
 
-Para rodar o script:
+
 
 ```
-psql -U postgres -d nome_do_banco -f script_trabalho01.sql
+cd bimestre02-2026
+psql -U postgres -d nome_do_banco -f script1.sql
+psql -U postgres -d nome_do_banco -f script2.sql
+psql -U postgres -d nome_do_banco -f funcoes.sql
+psql -U postgres -d nome_do_banco -f trigger_pedidos.sql
 ```
